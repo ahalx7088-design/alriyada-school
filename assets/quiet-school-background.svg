@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" fill="none">
+<g stroke="#777777" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".42">
+<!-- quiet school building -->
+<path d="M330 475V275l270-135 270 135v200M290 475h620M380 475V315h145v160M675 315h145v160M555 475V355h90v120"/>
+<path d="M355 275h490M600 140V90M585 108h30M350 250l250-125 250 125"/>
+<path d="M405 350h95M405 380h95M700 350h95M700 380h95M575 390h50"/>
+<!-- open book -->
+<path d="M110 565c85-35 155-25 220 15v105c-70-42-140-50-220-15zM330 580c75-40 145-50 220-15v105c-75-35-145-27-220 15zM330 580v105"/>
+<path d="M150 595c50-15 95-12 135 7M150 625c50-15 95-12 135 7M375 602c50-19 95-21 135-12M375 632c50-19 95-21 135-12"/>
+<!-- pencil -->
+<path d="M930 570l120-120 35 35-120 120-48 13zM930 570l-13 48 48-13M1050 450l25-25 35 35-25 25"/>
+<!-- stars and soft geometry -->
+<path d="M930 170v48M906 194h48M180 210v36M162 228h36M1010 315v30M995 330h30"/>
+</g><g stroke="#e3131b" stroke-width="4" stroke-linecap="round" opacity=".22"><path d="M250 170c35-28 70-28 105 0M845 650c40-30 80-30 120 0M570 55h60"/></g>
+</svg>
